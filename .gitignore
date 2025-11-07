@@ -1,0 +1,10 @@
+# dependencies
+node_modules/
+# next
+.next/
+out/
+# vercel
+.vercel/
+# env / misc
+.env*
+.DS_Store
