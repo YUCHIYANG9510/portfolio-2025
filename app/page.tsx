@@ -42,10 +42,10 @@ export default function Page() {
             <SoftwareProjectSection />
           </div>
           
-         {/* 其他作品 (原本的 ProjectGrid) 
+         {/* 其他作品 (原本的 ProjectGrid) */}
           <div className="mt-16 md:mt-20">
             <ProjectGrid />
-          </div>*/}
+          </div>
         </section>
 
         {/* Resume 區 
